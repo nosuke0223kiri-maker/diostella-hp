@@ -222,8 +222,8 @@ img { max-width: 100%; }
 .theme-text p { color: var(--text-dim); font-size: 0.95rem; line-height: 2; margin-bottom: 26px; }
 .swatches { list-style: none; display: flex; flex-direction: column; gap: 14px; }
 .swatches li { display: flex; align-items: center; gap: 14px; font-size: 0.9rem; color: var(--text); }
-/* 色見本の丸＝背景は縁の内側だけに塗る（縁の下まで塗ると半透明の縁から2色が透け、丸が角ばって縁の色もまだらに見えた・2026-12-03） */
-.sw { width: 26px; height: 26px; border-radius: 50%; flex: none; border: 1.5px solid rgba(var(--gold-rgb), 0.7); background-clip: padding-box; }
+/* 色見本の丸＝背景は縁の内側だけに塗る＋縁は少し離した金の輪（縁の下まで塗ると半透明の縁から2色が透け、丸が角ばって縁の色もまだらに見えた・2026-12-03） */
+.sw { width: 26px; height: 26px; border-radius: 50%; flex: none; border: 2px solid transparent; background-clip: padding-box; box-shadow: 0 0 0 1px rgba(var(--gold-rgb), 0.75); }
 .sw-black { background: linear-gradient(135deg, #000 50%, var(--gold) 50%); }
 .sw-white { background: linear-gradient(135deg, #fff 50%, #aa8732 50%); }
 
