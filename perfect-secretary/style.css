@@ -216,7 +216,7 @@ img { max-width: 100%; }
 .theme-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
 .theme-visual { display: flex; justify-content: center; gap: 24px; --phone-w: 230px; }
 .theme-visual .phone:last-child { border-color: rgba(170, 135, 50, 0.5); background: #f2eee6; }
-.theme-visual .phone:last-child::before { background: #fff; border: 1px solid rgba(170, 135, 50, 0.25); }
+/* 白×金の見本も切り欠きは実機と同じ黒（白に縁の線を引くと形が変に見えた・2026-12-03） */
 .theme-visual .phone:last-child .phone-screen { background: #fff; }
 .theme-text .section-tag { margin-bottom: 14px; }
 .theme-text p { color: var(--text-dim); font-size: 0.95rem; line-height: 2; margin-bottom: 26px; }
