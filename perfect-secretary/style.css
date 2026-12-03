@@ -225,7 +225,6 @@ img { max-width: 100%; }
 .sw { width: 26px; height: 26px; border-radius: 50%; flex: none; border: 1px solid var(--line-strong); }
 .sw-black { background: linear-gradient(135deg, #000 50%, var(--gold) 50%); }
 .sw-white { background: linear-gradient(135deg, #fff 50%, #aa8732 50%); }
-.sw-custom { background: conic-gradient(#e46b6b, #e4c56b, #7bd39a, #6bb6e4, #b06be4, #e46b6b); }
 
 /* ---- Secretary ---- */
 .secretary { position: relative; z-index: 1; padding: 130px 0; }
