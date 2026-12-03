@@ -355,6 +355,10 @@ img { max-width: 100%; }
 .store-btn.large { padding: 13px 26px; }
 .store-btn.large svg { width: 32px; height: 32px; }
 .store-btn.large .store-txt { font-size: 1.2rem; }
+/* 公式のバッジの絵（App Store）＝作り替えない・高さは HTML の height（40px 以上＝Apple のガイドライン） */
+.store-badge { display: inline-block; line-height: 0; transition: transform 0.3s ease; }
+.store-badge:hover { transform: translateY(-2px); }
+.store-badge img { width: auto; display: block; }
 
 /* ---- Animations ---- */
 @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
